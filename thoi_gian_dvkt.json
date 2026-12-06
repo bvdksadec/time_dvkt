@@ -1,0 +1,3363 @@
+[
+
+  {
+    "ma": "13.0023.2023",
+    "ten": "Theo dõi nhịp tim thai và cơn co tử cung bằng monitor sản khoa",
+    "thoi_gian": 24
+  },
+  {
+    "ma": "15.0302.0075",
+    "ten": "Cắt chỉ sau phẫu thuật",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "18.0155.0040",
+    "ten": "Chụp CLVT hàm-mặt không tiêm thuốc cản quang (từ 1-32 dãy)",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0255.0040",
+    "ten": "Chụp cắt lớp vi tính cột sống cổ không tiêm thuốc cản quang (từ 1- 32 dãy)",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0149.0040",
+    "ten": "Chụp CLVT sọ não không tiêm thuốc cản quang (từ 1-32 dãy)",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0259.0040",
+    "ten": "Chụp cắt lớp vi tính cột sống thắt lưng không tiêm thuốc cản quang (từ 1- 32 dãy)",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0261.0040",
+    "ten": "Chụp cắt lớp vi tính khớp thường quy không tiêm thuốc cản quang (từ 1- 32 dãy)",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0264.0040",
+    "ten": "Chụp cắt lớp vi tính xương chi không tiêm thuốc cản quang (từ 1- 32 dãy)",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "16.0199.1028",
+    "ten": "Phẫu thuật nhổ răng khôn mọc lệch hàm trên",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "16.0201.1028",
+    "ten": "Phẫu thuật nhổ răng khôn mọc lệch có cắt thân",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "16.0203.1026",
+    "ten": "Nhổ răng vĩnh viễn",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "16.0205.1024",
+    "ten": "Nhổ chân răng vĩnh viễn",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "16.0206.1026",
+    "ten": "Nhổ răng thừa",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "16.0239.1029",
+    "ten": "Nhổ chân răng sữa",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "18.0059.0001",
+    "ten": "Siêu âm dương vật",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "23.0234.1510",
+    "ten": "Đường máu mao mạch",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "18.0258.0041",
+    "ten": "Chụp cắt lớp vi tính cột sống ngực có tiêm thuốc cản quang (từ 1- 32 dãy)",
+    "thoi_gian": 10
+  },
+  {
+    "ma": "18.0265.0041",
+    "ten": "Chụp cắt lớp vi tính xương chi có tiêm thuốc cản quang (từ 1- 32 dãy)",
+    "thoi_gian": 10
+  },
+  {
+    "ma": "18.0150.0041",
+    "ten": "Chụp CLVT sọ não có tiêm thuốc cản quang (từ 1-32 dãy)",
+    "thoi_gian": 10
+  },
+  {
+    "ma": "18.0260.0041",
+    "ten": "Chụp cắt lớp vi tính cột sống thắt lưng có tiêm thuốc cản quang (từ 1- 32 dãy)",
+    "thoi_gian": 10
+  },
+  {
+    "ma": "17.0011.0237",
+    "ten": "Điều trị bằng tia hồng ngoại",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "18.0191.0040",
+    "ten": "Chụp cắt lớp vi tính lồng ngực không tiêm thuốc cản quang (từ 1- 32 dãy)",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0257.0040",
+    "ten": "Chụp cắt lớp vi tính cột sống ngực không tiêm thuốc cản quang (từ 1- 32 dãy)",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "17.0053.0267",
+    "ten": "Tập vận động có trợ giúp",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "17.0052.0267",
+    "ten": "Tập vận động thụ động",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "16.0198.1026",
+    "ten": "Phẫu thuật nhổ răng ngầm",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "16.0200.1028",
+    "ten": "Phẫu thuật nhổ răng khôn mọc lệch hàm dưới",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "16.0202.1028",
+    "ten": "Phẫu thuật nhổ răng khôn mọc lệch có cắt thân chia chân răng",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "18.0156.0041",
+    "ten": "Chụp CLVT hàm-mặt có tiêm thuốc cản quang (từ 1-32 dãy)",
+    "thoi_gian": 10
+  },
+  {
+    "ma": "18.0192.0041",
+    "ten": "Chụp cắt lớp vi tính lồng ngực có tiêm thuốc cản quang (từ 1- 32 dãy)",
+    "thoi_gian": 10
+  },
+  {
+    "ma": "18.0256.0041",
+    "ten": "Chụp cắt lớp vi tính cột sống cổ có tiêm thuốc cản quang (từ 1- 32 dãy)",
+    "thoi_gian": 10
+  },
+  {
+    "ma": "18.0262.0041",
+    "ten": "Chụp cắt lớp vi tính khớp thường quy có tiêm thuốc cản quang (từ 1- 32 dãy)",
+    "thoi_gian": 10
+  },
+  {
+    "ma": "17.0001.0254",
+    "ten": "Điều trị bằng sóng ngắn",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "18.0058.0069",
+    "ten": "Siêu âm Doppler tinh hoàn, mào tinh hoàn hai bên",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "08.0011.0243",
+    "ten": "Laser châm",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "03.0272.0243",
+    "ten": "Laser châm",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "17.0085.0282",
+    "ten": "Kỹ thuật xoa bóp vùng",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "23.0206.1596",
+    "ten": "Tổng phân tích nước tiểu (Bằng máy tự động)",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "02.0085.1778",
+    "ten": "Điện tim thường",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "21.0014.1778",
+    "ten": "Điện tim thường",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "02.0024.1791",
+    "ten": "Đo chức năng hô hấp",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "18.0031.0003",
+    "ten": "Siêu âm tử cung buồng trứng qua đường âm đạo",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "10.1023.0532",
+    "ten": "Nắn, bó bột gãy xương gót",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "17.0026.0220",
+    "ten": "Điều trị bằng máy kéo giãn cột sống",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "18.0052.0004",
+    "ten": "Siêu âm Doppler tim, van tim",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "13.0005.0675",
+    "ten": "Phẫu thuật lấy thai do bệnh lý sản khoa (rau tiền đạo, rau bong non, tiền sản giật, sản giật...)",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "13.0006.0673",
+    "ten": "Phẫu thuật lấy thai trên người bệnh có bệnh truyền nhiễm (viêm gan nặng, HIV-AIDS, H5N1, tiêu chảy cấp...)",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "13.0007.0671",
+    "ten": "Phẫu thuật lấy thai lần đầu",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "13.0010.0660",
+    "ten": "Phẫu thuật cắt tử cung và thắt động mạch hạ vị do chảy máu thứ phát sau phẫu thuật sản khoa",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "02.0373.0001",
+    "ten": "Siêu âm khớp (một vị trí)",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "02.0374.0001",
+    "ten": "Siêu âm phần mềm (một vị trí)",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0001.0001",
+    "ten": "Siêu âm tuyến giáp",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0002.0001",
+    "ten": "Siêu âm các tuyến nước bọt",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0003.0001",
+    "ten": "Siêu âm cơ phần mềm vùng cổ mặt",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0004.0001",
+    "ten": "Siêu âm hạch vùng cổ",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0006.0001",
+    "ten": "Siêu âm hốc mắt",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0007.0001",
+    "ten": "Siêu âm qua thóp",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0008.0001",
+    "ten": "Siêu âm nhãn cầu",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "02.0314.0001",
+    "ten": "Siêu âm ổ bụng",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "01.0303.0001",
+    "ten": "Siêu âm cấp cứu tại giường bệnh",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0057.0001",
+    "ten": "Siêu âm tinh hoàn hai bên",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0013.0001",
+    "ten": "Siêu âm các khối u phổi ngoại vi",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0015.0001",
+    "ten": "Siêu âm ổ bụng (gan mật, tụy, lách, thận, bàng quang)",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0018.0001",
+    "ten": "Siêu âm tử cung phần phụ",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0019.0001",
+    "ten": "Siêu âm ống tiêu hóa (dạ dày, ruột non, đại tràng)",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0020.0001",
+    "ten": "Siêu âm thai (thai, nhau thai, nước ối)",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0030.0001",
+    "ten": "Siêu âm tử cung buồng trứng qua đường bụng",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0034.0001",
+    "ten": "Siêu âm thai nhi trong 3 tháng đầu",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "18.0035.0001",
+    "ten": "Siêu âm thai nhi trong 3 tháng giữa",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "18.0036.0001",
+    "ten": "Siêu âm thai nhi trong 3 tháng cuối",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "18.0043.0001",
+    "ten": "Siêu âm khớp (gối, háng, khuỷu, cổ tay….)",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0044.0001",
+    "ten": "Siêu âm phần mềm (da, tổ chức dưới da, cơ….)",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "03.0070.0001",
+    "ten": "Siêu âm màng phổi",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0016.0001",
+    "ten": "Siêu âm hệ tiết niệu (thận, tuyến thượng thận, bàng quang, tiền liệt tuyến)",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "08.0002.0224",
+    "ten": "Hào châm",
+    "thoi_gian": 25
+  },
+  {
+    "ma": "03.0289.0224",
+    "ten": "Hào châm",
+    "thoi_gian": 25
+  },
+  {
+    "ma": "01.0239.0001",
+    "ten": "Siêu âm ổ bụng tại giường cấp cứu",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0012.0001",
+    "ten": "Siêu âm thành ngực (cơ, phần mềm thành ngực)",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0054.0001",
+    "ten": "Siêu âm tuyến vú hai bên",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0011.0001",
+    "ten": "Siêu âm màng phổi",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "22.0308.1306",
+    "ten": "Nghiệm pháp Coombs gián tiếp (Kỹ thuật ống nghiệm)",
+    "thoi_gian": 180
+  },
+  {
+    "ma": "08.0414.0280",
+    "ten": "Xoa bóp bấm huyệt điều trị liệt dây thần kinh số VII ngoại biên",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "24.0263.1665",
+    "ten": "Hồng cầu, bạch cầu trong phân soi tươi",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "13.0088.0689",
+    "ten": "Phẫu thuật nội soi thai ngoài tử cung vỡ",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "14.0200.0782",
+    "ten": "Lấy dị vật kết mạc",
+    "thoi_gian": 10
+  },
+  {
+    "ma": "14.0203.0075",
+    "ten": "Cắt chỉ khâu da mi đơn giản",
+    "thoi_gian": 10
+  },
+  {
+    "ma": "13.0224.0631",
+    "ten": "Triệt sản nữ qua đường rạch nhỏ",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "14.0065.0824",
+    "ten": "Phẫu thuật mộng có ghép (kết mạc rời tự thân, màng ối...) có hoặc không áp thuốc chống chuyển hóa",
+    "thoi_gian": 40
+  },
+  {
+    "ma": "23.0069.1561",
+    "ten": "Định lượng FT4 (Free Thyroxine) [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0041.1506",
+    "ten": "Định lượng Cholesterol toàn phần (máu)",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "13.0002.0672",
+    "ten": "Phẫu thuật lấy thai lần hai trở lên",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "10.0934.0563",
+    "ten": "Rút đinh/tháo phương tiện kết hợp xương",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "24.0267.1674",
+    "ten": "Trứng giun, sán soi tươi",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "15.0077.0978",
+    "ten": "Phẫu thuật nội soi mở xoang sàng",
+    "thoi_gian": 120
+  },
+  {
+    "ma": "15.0078.0978",
+    "ten": "Phẫu thuật nội soi mở xoang hàm",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "03.0089.0898",
+    "ten": "Khí dung thuốc cấp cứu",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "15.0195.1002",
+    "ten": "Phẫu thuật cắt u vùng niêm mạc má",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "03.0133.0210",
+    "ten": "Thông tiểu",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "08.0006.0271",
+    "ten": "Thủy châm",
+    "thoi_gian": 25
+  },
+  {
+    "ma": "27.0010.0970",
+    "ten": "Phẫu thuật nội soi chỉnh hình vách ngăn",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "17.0004.0232",
+    "ten": "Điều trị bằng từ trường",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "08.0429.0280",
+    "ten": "Xoa bóp bấm huyệt điều trị đau do thoái hóa khớp",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "13.0174.0653",
+    "ten": "Cắt u vú lành tính",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "23.0180.1577",
+    "ten": "Định lượng Canxi (niệu)",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0188.1586",
+    "ten": "Định tính Marijuana (THC) (test nhanh) [niệu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "08.0430.0280",
+    "ten": "Xoa bóp bấm huyệt điều trị đau lưng",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "08.0007.0227",
+    "ten": "Cấy chỉ",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "15.0233.0135",
+    "ten": "Nội soi thực quản ống mềm chẩn đoán gây tê/gây mê",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "22.0304.1306",
+    "ten": "Nghiệm pháp Coombs trực tiếp (Kỹ thuật ống nghiệm)",
+    "thoi_gian": 180
+  },
+  {
+    "ma": "08.0391.0280",
+    "ten": "Xoa bóp bấm huyệt điều trị liệt nửa người do tai biến mạch máu não",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "08.0392.0280",
+    "ten": "Xoa bóp bấm huyệt điều trị hội chứng thắt lưng- hông",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "24.0269.1674",
+    "ten": "Strongyloides stercoralis (Giun lươn) ấu trùng soi tươi",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "13.0090.0689",
+    "ten": "Phẫu thuật nội soi thai ngoài tử cung chưa vỡ",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "13.0081.0689",
+    "ten": "Phẫu thuật nội soi cắt u nang buồng trứng, nang cạnh vòi tử cung",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "24.0003.1715",
+    "ten": "Vi khuẩn nuôi cấy và định danh phương pháp thông thường",
+    "thoi_gian": 4320
+  },
+  {
+    "ma": "24.0006.1723",
+    "ten": "Vi khuẩn kháng thuốc định tính",
+    "thoi_gian": 1440
+  },
+  {
+    "ma": "14.0204.0075",
+    "ten": "Cắt chỉ khâu kết mạc",
+    "thoi_gian": 10
+  },
+  {
+    "ma": "24.0017.1714",
+    "ten": "AFB trực tiếp nhuộm Ziehl-Neelsen",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "18.0048.0004",
+    "ten": "Doppler động mạch cảnh, Doppler xuyên sọ",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "23.0051.1494",
+    "ten": "Định lượng Creatinin (máu)",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0084.1506",
+    "ten": "Định lượng HDL-C (High density lipoprotein Cholesterol) [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0166.1494",
+    "ten": "Định lượng Urê máu [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "10.0876.0559",
+    "ten": "Phẫu thuật tổn thương gân duỗi dài ngón I",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "24.0094.1623",
+    "ten": "Streptococcus pyogenes ASO",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "24.0174.1661",
+    "ten": "HIV Ag/Ab miễn dịch tự động",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "21.0084.0754",
+    "ten": "Đo khúc xạ máy",
+    "thoi_gian": 3
+  },
+  {
+    "ma": "13.0004.0675",
+    "ten": "Phẫu thuật lấy thai trên người bệnh mắc bệnh toàn thân (tim, thận, gan, huyết học, nội tiết...)",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "03.3826.0075",
+    "ten": "Thay băng, cắt chỉ vết mổ",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "02.0231.0164",
+    "ten": "Rút catheter đường hầm",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "13.0024.0613",
+    "ten": "Đỡ đẻ ngôi ngược (*)",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "13.0028.0617",
+    "ten": "Giác hút",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "13.0032.0632",
+    "ten": "Lấy khối máu tụ âm đạo, tầng sinh môn",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "13.0033.0614",
+    "ten": "Đỡ đẻ thường ngôi chỏm",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "13.0048.0640",
+    "ten": "Nong cổ tử cung do bế sản dịch",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "10.0870.0556",
+    "ten": "Phẫu thuật kết hợp xương gãy xương đốt bàn và đốt ngón chân",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "10.0875.0559",
+    "ten": "Phẫu thuật tổn thương gân chày trước",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "10.0877.0559",
+    "ten": "Phẫu thuật tổn thương gân Achille",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "10.0915.0556",
+    "ten": "Phẫu thuật kết hợp xương gãy 2 xương cẳng tay",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "03.2178.0900",
+    "ten": "Lấy dị vật hạ họng",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "15.0147.1006",
+    "ten": "Hút rửa mũi, xoang sau mổ",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "12.0267.0653",
+    "ten": "Cắt u vú lành tính",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "16.0197.1036",
+    "ten": "Phẫu thuật nhổ răng lạc chỗ",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "16.0216.1041",
+    "ten": "Phẫu thuật cắt phanh lưỡi",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "03.2120.0899",
+    "ten": "Làm thuốc tai",
+    "thoi_gian": 6
+  },
+  {
+    "ma": "03.2154.0897",
+    "ten": "Làm Proetz",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "15.0113.0970",
+    "ten": "Phẫu thuật nội soi chỉnh hình vách ngăn mũi",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "15.0212.0900",
+    "ten": "Lấy dị vật họng miệng",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "15.0213.0900",
+    "ten": "Lấy dị vật hạ họng",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "15.0219.1888",
+    "ten": "Đặt nội khí quản",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "10.1017.0533",
+    "ten": "Bó bột ống trong gãy xương bánh chè",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "03.2069.1022",
+    "ten": "Nắn sai khớp thái dương hàm",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "03.2072.1009",
+    "ten": "Cố định tạm thời sơ cứu gãy xương hàm",
+    "thoi_gian": 75
+  },
+  {
+    "ma": "24.0122.1643",
+    "ten": "HBsAb test nhanh",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "24.0265.1674",
+    "ten": "Đơn bào đường ruột soi tươi",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "03.0101.0206",
+    "ten": "Thay canuyn mở khí quản",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "03.0131.0158",
+    "ten": "Rửa bàng quang lấy máu cục",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "03.0143.0004",
+    "ten": "Siêu âm Doppler xuyên sọ",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "14.0185.0798",
+    "ten": "Múc nội nhãn",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "14.0206.0730",
+    "ten": "Bơm rửa lệ đạo",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "14.0215.0505",
+    "ten": "Rạch áp xe mi",
+    "thoi_gian": 10
+  },
+  {
+    "ma": "14.0218.0849",
+    "ten": "Soi đáy mắt trực tiếp",
+    "thoi_gian": 3
+  },
+  {
+    "ma": "23.0003.1494",
+    "ten": "Định lượng Acid Uric [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0007.1494",
+    "ten": "Định lượng Albumin [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0009.1493",
+    "ten": "Đo hoạt độ ALP (Alkalin Phosphatase) [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0010.1494",
+    "ten": "Đo hoạt độ Amylase [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "14.0005.0815",
+    "ten": "Phẫu thuật tán nhuyễn thể thủy tinh bằng siêu âm (Phaco) có hoặc không đặt IOL",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "17.0073.0277",
+    "ten": "Tập các kiểu thở",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "23.0018.1457",
+    "ten": "Định lượng AFP (Alpha Fetoproteine) [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0019.1493",
+    "ten": "Đo hoạt độ ALT (GPT) [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "16.0335.1022",
+    "ten": "Nắn sai khớp thái dương hàm",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "17.0007.0234",
+    "ten": "Điều trị bằng các dòng điện xung",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "22.0001.1352",
+    "ten": "Thời gian prothrombin (PT: Prothrombin Time), (Các tên khác: TQ; Tỷ lệ Prothrombin) bằng máy tự động",
+    "thoi_gian": 120
+  },
+  {
+    "ma": "22.0005.1354",
+    "ten": "Thời gian thromboplastin một phần hoạt hóa (APTT: Activated Partial Thromboplastin Time), (Tên khác: TCK) bằng máy tự động",
+    "thoi_gian": 120
+  },
+  {
+    "ma": "22.0134.1296",
+    "ten": "Xét nghiệm hồng cầu lưới (bằng phương pháp thủ công)",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "06.0037.0004",
+    "ten": "Siêu âm Doppler xuyên sọ",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "02.0009.0077",
+    "ten": "Chọc dò dịch màng phổi",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "22.0142.1304",
+    "ten": "Máu lắng (bằng phương pháp thủ công)",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "22.0013.1242",
+    "ten": "Định lượng Fibrinogen (Tên khác: Định lượng yếu tố I), phương pháp Clauss- phương pháp trực tiếp, bằng máy tự động",
+    "thoi_gian": 120
+  },
+  {
+    "ma": "22.0019.1348",
+    "ten": "Thời gian máu chảy phương pháp Duke",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "22.0023.1239",
+    "ten": "Định lượng D-Dimer",
+    "thoi_gian": 120
+  },
+  {
+    "ma": "23.0184.1598",
+    "ten": "Định lượng Creatinin (niệu)",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0194.1589",
+    "ten": "Định tính Morphin (test nhanh) [niệu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "21.0085.0753",
+    "ten": "Đo khúc xạ giác mạc Javal",
+    "thoi_gian": 3
+  },
+  {
+    "ma": "24.0180.1662.K.79394",
+    "ten": "HIV đo tải lượng hệ thống tự động",
+    "thoi_gian": 300
+  },
+  {
+    "ma": "24.0183.1637",
+    "ten": "Dengue virus NS1Ag test nhanh",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "11.0004.1149",
+    "ten": "Thay băng điều trị vết bỏng từ 10% - 19% diện tích cơ thể ở người lớn",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0111.1534",
+    "ten": "Đo hoạt độ LDH (Lactat dehydrogenase) [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0121.1548",
+    "ten": "Định lượng proBNP (NT-proBNP) [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "08.0432.0280",
+    "ten": "Xoa bóp bấm huyệt điều trị hội chứng vai gáy",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "11.0009.1149",
+    "ten": "Thay băng điều trị vết bỏng từ 10% - 19% diện tích cơ thể ở trẻ em",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "24.0124.1619",
+    "ten": "HBsAb định lượng",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "24.0130.1645",
+    "ten": "HBeAg test nhanh",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0201.1593",
+    "ten": "Định lượng Protein (niệu)",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0130.1549",
+    "ten": "Định lượng Pro-calcitonin [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0139.1553",
+    "ten": "Định lượng PSA toàn phần (Total prostate-Specific Antigen) [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "13.0068.0681",
+    "ten": "Phẫu thuật mở bụng cắt tử cung hoàn toàn",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0161.1569",
+    "ten": "Định lượng Troponin I [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "02.0232.0158",
+    "ten": "Rửa bàng quang lấy máu cục",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "13.0071.0679",
+    "ten": "Phẫu thuật mở bụng bóc u xơ tử cung",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "16.0298.1009",
+    "ten": "Cố định tạm thời sơ cứu gãy xương hàm",
+    "thoi_gian": 75
+  },
+  {
+    "ma": "24.0319.1674",
+    "ten": "Vi nấm soi tươi",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "25.0007.1758",
+    "ten": "Chọc hút kim nhỏ tuyến giáp",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "09.0151.0004",
+    "ten": "Siêu âm tim cấp cứu tại giường",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "10.0810.0559",
+    "ten": "Phẫu thuật vết thương bàn tay tổn thương gân duỗi",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "10.0862.0571",
+    "ten": "Phẫu thuật làm mỏm cụt ngón và đốt bàn ngón",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "03.0041.0004",
+    "ten": "Siêu âm tim cấp cứu tại giường",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "03.1956.1029",
+    "ten": "Nhổ chân răng sữa",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "15.0051.0216",
+    "ten": "Khâu vết rách vành tai",
+    "thoi_gian": 120
+  },
+  {
+    "ma": "03.0648.0280",
+    "ten": "Xoa bóp bấm huyệt điều trị đau lưng",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "03.0651.0280",
+    "ten": "Xoa bóp bấm huyệt điều trị hội chứng vai gáy",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "03.2735.0653",
+    "ten": "Cắt u vú lành tính",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "03.2184.0899",
+    "ten": "Làm thuốc tai, mũi, thanh quản",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "15.0058.0899",
+    "ten": "Làm thuốc tai",
+    "thoi_gian": 6
+  },
+  {
+    "ma": "24.0119.1649",
+    "ten": "HBsAg miễn dịch tự động",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "14.0083.0836",
+    "ten": "Cắt u da mi không ghép",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "23.0133.1494",
+    "ten": "Định lượng Protein toàn phần [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "13.0067.0657",
+    "ten": "Phẫu thuật cắt tử cung đường âm đạo",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0158.1506",
+    "ten": "Định lượng Triglycerid (máu) [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0162.1570",
+    "ten": "Định lượng TSH (Thyroid Stimulating hormone) [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "24.0146.1622",
+    "ten": "HCV Ab miễn dịch tự động",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "02.0233.0158",
+    "ten": "Rửa bàng quang",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "13.0074.0686",
+    "ten": "Phẫu thuật mở bụng xử trí viêm phúc mạc tiểu khung, viêm phần phụ, ứ mủ vòi trứng",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "10.0811.0559",
+    "ten": "Phẫu thuật vết thương phần mềm tổn thương gân gấp",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "22.0117.1503",
+    "ten": "Định lượng sắt huyết thanh",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "10.0840.0559",
+    "ten": "Khâu tổn thương gân gấp bàn tay ở vùng II",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "14.0258.0754",
+    "ten": "Đo khúc xạ máy",
+    "thoi_gian": 3
+  },
+  {
+    "ma": "15.0056.0882",
+    "ten": "Chọc hút dịch vành tai",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "01.0160.0210",
+    "ten": "Đặt ống thông dẫn lưu bàng quang",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "03.1800.1036",
+    "ten": "Phẫu thuật nhổ răng lạc chỗ",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "15.0059.0908",
+    "ten": "Lấy nút biểu bì ống tai ngoài",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "03.1815.1041",
+    "ten": "Phẫu thuật cắt phanh lưỡi",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "03.0630.0280",
+    "ten": "Xoa bóp bấm huyệt điều trị liệt dây thần kinh số VII ngoại biên",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "01.0208.0004",
+    "ten": "Siêu âm Doppler xuyên sọ",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0010.0069",
+    "ten": "Siêu âm Doppler u tuyến, hạch vùng cổ",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0022.0069",
+    "ten": "Siêu âm Doppler gan lách",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0033.0004",
+    "ten": "Siêu âm Doppler tử cung, buồng trứng qua đường âm đạo",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "03.1690.0075",
+    "ten": "Cắt chỉ khâu kết mạc",
+    "thoi_gian": 10
+  },
+  {
+    "ma": "03.1692.0730",
+    "ten": "Bơm rửa lệ đạo",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "03.1699.0849",
+    "ten": "Soi đáy mắt trực tiếp",
+    "thoi_gian": 3
+  },
+  {
+    "ma": "03.1703.0075",
+    "ten": "Cắt chỉ khâu da",
+    "thoi_gian": 10
+  },
+  {
+    "ma": "01.0018.0004",
+    "ten": "Siêu âm tim cấp cứu tại giường",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "01.0032.0299",
+    "ten": "Sốc điện ngoài lồng ngực cấp cứu",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "10.0828.0556",
+    "ten": "Phẫu thuật chỉnh trục Cal lệch đầu dưới xương quay",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "10.0847.0551",
+    "ten": "Phẫu thuật điều trị viêm bao hoạt dịch của gân gấp bàn ngón tay",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "20.0084.0440",
+    "ten": "Nội soi tán sỏi niệu quản (búa khí nén, siêu âm, laser)",
+    "thoi_gian": 90
+  },
+  {
+    "ma": "03.3797.0571",
+    "ten": "Tháo bỏ các ngón chân",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "23.0020.1493",
+    "ten": "Đo hoạt độ AST (GOT) [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0025.1493",
+    "ten": "Định lượng Bilirubin trực tiếp [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0027.1493",
+    "ten": "Định lượng Bilirubin toàn phần [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0028.1466",
+    "ten": "Định lượng BNP (B- Type Natriuretic Peptide) [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0039.1476",
+    "ten": "Định lượng CEA (Carcino Embryonic Antigen) [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0063.1514",
+    "ten": "Định lượng Ferritin [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0068.1561",
+    "ten": "Định lượng FT3 (Free Triiodothyronine) [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0075.1494",
+    "ten": "Định lượng Glucose [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0077.1518",
+    "ten": "Đo hoạt độ GGT (Gama Glutamyl Transferase) [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0083.1523",
+    "ten": "Định lượng HbA1c [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0103.1531",
+    "ten": "Xét nghiệm Khí máu [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0104.1532",
+    "ten": "Định lượng Lactat (Acid Lactic) [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "18.0017.0003",
+    "ten": "Siêu âm tiền liệt tuyến qua trực tràng",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "03.1675.0798",
+    "ten": "Múc nội nhãn",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "18.0045.0004",
+    "ten": "Siêu âm Doppler động mạch, tĩnh mạch chi dưới",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "10.0954.0576",
+    "ten": "Phẫu thuật vết thương phần mềm đơn giản/rách da đầu",
+    "thoi_gian": 90
+  },
+  {
+    "ma": "03.0029.0192",
+    "ten": "Sốc điện ngoài lồng ngực cấp cứu",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "18.0021.0069",
+    "ten": "Siêu âm Doppler các khối u trong ổ bụng",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0025.0069",
+    "ten": "Siêu âm Doppler tử cung phần phụ",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0026.0069",
+    "ten": "Siêu âm Doppler thai nhi (thai, nhau thai, dây rốn, động mạch tử cung)",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0032.0069",
+    "ten": "Siêu âm Doppler tử cung, buồng trứng qua đường bụng",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0055.0069",
+    "ten": "Siêu âm Doppler tuyến vú",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "23.0058.1487",
+    "ten": "Điện giải đồ (Na, K, Cl) [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0024.1464",
+    "ten": "Định lượng bhCG (Beta human Chorionic Gonadotropins) [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0040.1507",
+    "ten": "Đo hoạt độ Cholinesterase (ChE) [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0046.1480",
+    "ten": "Định lượng Cortisol (máu)",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "12.0084.1039",
+    "ten": "Cắt u lợi đường kính 2 cm trở lên",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "01.0077.1888",
+    "ten": "Thay ống nội khí quản",
+    "thoi_gian": 210
+  },
+  {
+    "ma": "03.1706.0782",
+    "ten": "Lấy dị vật kết mạc",
+    "thoi_gian": 10
+  },
+  {
+    "ma": "18.0023.0004",
+    "ten": "Siêu âm Doppler mạch máu ổ bụng (động mạch chủ, mạc treo tràng trên, thân tạng…)",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0024.0004",
+    "ten": "Siêu âm Doppler động mạch thận",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0029.0004",
+    "ten": "Siêu âm Doppler tĩnh mạch chậu, chủ dưới",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0037.0004",
+    "ten": "Siêu âm Doppler động mạch tử cung",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "01.0019.0004",
+    "ten": "Siêu âm Doppler mạch cấp cứu tại giường",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "01.0080.0206",
+    "ten": "Thay canuyn mở khí quản",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "01.0073.0120",
+    "ten": "Mở khí quản thường quy",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "01.0086.0898",
+    "ten": "Khí dung thuốc cấp cứu (một lần)",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "02.0061.0164",
+    "ten": "Rút ống dẫn lưu màng phổi, ống dẫn lưu ổ áp xe",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "02.0112.0004",
+    "ten": "Siêu âm Doppler mạch máu",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "02.0113.0004",
+    "ten": "Siêu âm Doppler tim",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "02.0119.0004",
+    "ten": "Siêu âm tim cấp cứu tại giường",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "02.0212.0150",
+    "ten": "Nội soi bàng quang chẩn đoán (Nội soi bàng quang không sinh thiết)",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "02.0153.0004",
+    "ten": "Siêu âm Doppler xuyên sọ",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "02.0188.0210",
+    "ten": "Đặt sonde bàng quang",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "03.4246.0198",
+    "ten": "Tháo bột các loại",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "03.4248.0004",
+    "ten": "Siêu âm tim Doppler",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "02.0067.0206",
+    "ten": "Thay canuyn mở khí quản",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "02.0032.0898",
+    "ten": "Khí dung thuốc giãn phế quản",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "01.0164.0210",
+    "ten": "Thông bàng quang",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "01.0165.0158",
+    "ten": "Rửa bàng quang lấy máu cục",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "01.0174.0195",
+    "ten": "Thận nhân tạo cấp cứu",
+    "thoi_gian": 120
+  },
+  {
+    "ma": "22.0292.1280",
+    "ten": "Định nhóm máu hệ Rh(D) (Kỹ thuật phiến đá)",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "17.0008.0253",
+    "ten": "Điều trị bằng siêu âm",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "22.0279.1269",
+    "ten": "Định nhóm máu hệ ABO (Kỹ thuật ống nghiệm)",
+    "thoi_gian": 90
+  },
+  {
+    "ma": "22.0576.1331",
+    "ten": "Phát hiện chất ức chế không phụ thuộc thời gian và nhiệt độ đường đông máu nội sinh",
+    "thoi_gian": 240
+  },
+  {
+    "ma": "24.0151.1654",
+    "ten": "HCV đo tải lượng Real-time PCR",
+    "thoi_gian": 300
+  },
+  {
+    "ma": "01.0182.0118",
+    "ten": "Lọc máu thẩm tách liên tục cấp cứu (CVVHDF) cho người bệnh sốc nhiễm khuẩn",
+    "thoi_gian": 1080
+  },
+  {
+    "ma": "27.0434.0689",
+    "ten": "Phẫu thuật nội soi u nang buồng trứng",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "22.0291.1280",
+    "ten": "Định nhóm máu hệ Rh(D) (Kỹ thuật ống nghiệm)",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "22.0280.1269",
+    "ten": "Định nhóm máu hệ ABO (Kỹ thuật phiến đá)",
+    "thoi_gian": 90
+  },
+  {
+    "ma": "23.0011.1459",
+    "ten": "Định lượng Amoniac (NH3) [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0109.1536",
+    "ten": "Đo hoạt độ Lipase [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0118.1503",
+    "ten": "Định lượng Mg [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0128.1494",
+    "ten": "Định lượng Phospho (máu)",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "24.0136.1651",
+    "ten": "HBV đo tải lượng Real-time PCR",
+    "thoi_gian": 300
+  },
+  {
+    "ma": "18.0220.0040",
+    "ten": "Chụp cắt lớp vi tính bụng - tiểu khung thường quy (từ 1-32 dãy) [không có thuốc cản quang]",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0221.0040",
+    "ten": "Chụp cắt lớp vi tính tiểu khung thường quy (gồm: chụp cắt lớp vi tính tử cung - buồng trứng, tiền liệt tuyến, các khối u vùng tiểu khung.v.v.) (từ 1-32  dãy) [không có thuốc cản quang]",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "16.0043.1020",
+    "ten": "Lấy cao răng [hai hàm]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "15.0303.0200",
+    "ten": "Thay băng vết mổ [chiều dài  ≤ 15cm]",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "18.0156.0041",
+    "ten": "Chụp CLVT hàm - mặt có tiêm thuốc cản quang (từ 1-32 dãy)",
+    "thoi_gian": 10
+  },
+  {
+    "ma": "18.0219.0041",
+    "ten": "Chụp cắt lớp vi tính tầng trên ổ bụng thường quy (gồm: chụp cắt lớp vi tính gan - mật, tụy, lách, dạ dày - tá tràng.v.v.) (từ 1-32 dãy) [có thuốc cản quang]",
+    "thoi_gian": 10
+  },
+  {
+    "ma": "18.0221.0041",
+    "ten": "Chụp cắt lớp vi tính tiểu khung thường quy (gồm: chụp cắt lớp vi tính tử cung - buồng trứng, tiền liệt tuyến, các khối u vùng tiểu khung.v.v.) (từ 1-32 dãy) [có thuốc cản quang]",
+    "thoi_gian": 10
+  },
+  {
+    "ma": "18.0222.0041",
+    "ten": "Chụp cắt lớp vi tính hệ tiết niệu thường quy (từ 1-32 dãy) [có thuốc cản quang]",
+    "thoi_gian": 10
+  },
+  {
+    "ma": "18.0223.0041",
+    "ten": "Chụp cắt lớp vi tính tầng trên ổ bụng có khảo sát mạch các tạng (bao gồm mạch: gan, tụy, lách và mạch khối u) (từ 1-32 dãy) [có thuốc cản quang]",
+    "thoi_gian": 10
+  },
+  {
+    "ma": "08.0005.0230",
+    "ten": "Điện châm [kim ngắn]",
+    "thoi_gian": 25
+  },
+  {
+    "ma": "15.0301.0216",
+    "ten": "Khâu vết thương đơn giản vùng đầu, mặt, cổ [tổn thương nông chiều dài < l0 cm]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "15.0301.0217",
+    "ten": "Khâu vết thương đơn giản vùng đầu, mặt, cổ [tổn thương nông chiều dài ≥ l0 cm]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "15.0301.0218",
+    "ten": "Khâu vết thương đơn giản vùng đầu, mặt, cổ [ tổn thương sâu chiều dài < l0 cm]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "18.0222.0040",
+    "ten": "Chụp cắt lớp vi tính hệ tiết niệu thường quy (từ 1-32 dãy) [không có thuốc cản quang]",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0219.0040",
+    "ten": "Chụp cắt lớp vi tính tầng trên ổ bụng thường quy (gồm: chụp cắt lớp vi tính gan - mật, tụy, lách, dạ dày - tá tràng.v.v.) (từ 1-32 dãy) [không có thuốc cản quang]",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "16.0043.1021",
+    "ten": "Lấy cao răng [một vùng hoặc một hàm]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "08.0005.2046",
+    "ten": "Điện châm [kim dài]",
+    "thoi_gian": 25
+  },
+  {
+    "ma": "07.0225.0201",
+    "ten": "Thay băng trên người bệnh đái tháo đường [chiều dài trên 15cm đến 30 cm]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "07.0225.0202",
+    "ten": "Thay băng trên người bệnh đái tháo đường [chiều dài từ trên 30 cm đến 50 cm]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "10.1020.0525",
+    "ten": "Nắn, bó bột gãy 1/3 giữa hai xương cẳng chân  [bột liền]",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "10.1021.0525",
+    "ten": "Nắn, bó bột gãy 1/3 dưới hai xương cẳng chân  [bột liền]",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "10.1024.0519",
+    "ten": "Nắn, bó bột gãy xương ngón chân [bột liền]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "10.1028.0519",
+    "ten": "Nắn, bó bột gãy xương bàn chân  [bột liền]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "18.0058.0069",
+    "ten": "Siêu âm doppler tinh hoàn, mào tinh hoàn hai bên",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0081.2002",
+    "ten": "Chụp X-quang răng cận chóp (Periapical) [số hóa]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "03.1858.1012",
+    "ten": "Điều trị tủy răng và hàn kín hệ thống ống tủy bằng Gutta percha nguội [răng số 6,7 hàm trên]",
+    "thoi_gian": 120
+  },
+  {
+    "ma": "03.2117.0901",
+    "ten": "Lấy dị vật tai [đơn giản]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "10.1004.0527",
+    "ten": "Nắn, bó bột gãy 1/3 trên hai xương cẳng tay  [bột liền]",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "16.0232.1017",
+    "ten": "Điều trị tủy răng sữa [nhiều chân]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "15.0142.0868",
+    "ten": "Cầm máu mũi bằng vật liệu cầm máu [1 bên]",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "15.0142.0869",
+    "ten": "Cầm máu mũi bằng vật liệu cầm máu [2 bên]",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "15.0143.0907",
+    "ten": "Lấy dị vật mũi [không gây mê]",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "15.0234.0925",
+    "ten": "Nội soi thực quản ống cứng lấy dị vật gây tê/gây mê [gây mê]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "14.0166.0778",
+    "ten": "Lấy dị vật giác mạc sâu [gây tê]",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "18.0138.0023",
+    "ten": "Chụp X-quang tử cung vòi trứng [bao gồm cả thuốc]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "18.0138.0031",
+    "ten": "Chụp X-quang tử cung vòi trứng [số hóa]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "18.0220.0041",
+    "ten": "Chụp cắt lớp vi tính bụng - tiểu khung thường quy (từ 1-32 dãy) [có thuốc cản quang]",
+    "thoi_gian": 10
+  },
+  {
+    "ma": "15.0149.0937",
+    "ten": "Phẫu thuật cắt Amidan [dao điện]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "15.0303.2047",
+    "ten": "Thay băng vết mổ [chiều dài trên 15cm đến 30 cm]",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "07.0225.0200",
+    "ten": "Thay băng trên người bệnh đái tháo đường [chiều dài  ≤ 15cm]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "07.0225.0203",
+    "ten": "Thay băng trên người bệnh đái tháo đường [chiều dài từ trên 15 cm đến 30 cm nhiễm trùng]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "11.0005.1148",
+    "ten": "Thay băng điều trị vết bỏng dưới 10% diện tích cơ thể ở người lớn [dưới 10% diện tích cơ thể]",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "11.0010.1148",
+    "ten": "Thay băng điều trị vết bỏng dưới 10% diện tích cơ thể ở trẻ em [dưới 10% diện tích cơ thể",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "15.0134.0913",
+    "ten": "Nâng xương chính mũi sau chấn thương [gây tê]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "15.0235.0928",
+    "ten": "Nội soi thực quản ống mềm lấy dị vật gây tê/gây mê [gây tê]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "10.1019.0525",
+    "ten": "Nắn, bó bột gãy 1/3 trên hai xương cẳng chân  [bột liền]",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "14.0187.0788",
+    "ten": "Phẫu thuật quặm [1 mi  - gây mê]",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "14.0187.0789",
+    "ten": "Phẫu thuật quặm  [1 mi  - gây tê ]",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "18.0140.0020",
+    "ten": "Chụp X-quang niệu đồ tĩnh mạch (UIV) [có thuốc cản quang]",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0140.0032",
+    "ten": "Chụp X-quang niệu đồ tĩnh mạch (UIV) [có thuốc cản quang UVI, số hóa]",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0141.0020",
+    "ten": "Chụp X-quang bể thận - niệu quản xuôi dòng [có thuốc cản quang]",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0141.0032",
+    "ten": "Chụp X-quang bể thận - niệu quản xuôi dòng [có thuốc cản quang, số hóa]",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0124.0034",
+    "ten": "Chụp X-quang thực quản cổ nghiêng [có thuốc cản quang, số hóa]",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0130.0035",
+    "ten": "Chụp X-quang thực quản dạ dày [có thuốc cản quang, số hóa]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "10.0783.0556",
+    "ten": "Phẫu thuật kết hợp xương gãy 2 mắt cá cổ chân",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0219.1494",
+    "ten": "Định lượng Protein [dịch chọc dò]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "10.0820.0556",
+    "ten": "Phẫu thuật kết hợp xương gãy đầu dưới xương quay",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "03.2245.0218",
+    "ten": "Khâu vết thương phần mềm vùng đầu cổ [tổn thương sâu chiều dài < l0 cm]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "03.1858.1015",
+    "ten": "Điều trị tủy răng và hàn kín hệ thống ống tủy bằng Gutta percha nguội [răng số 6,7 hàm trên]",
+    "thoi_gian": 120
+  },
+  {
+    "ma": "10.0990.0529",
+    "ten": "Nắn, bó bột gãy 1/3 dưới xương đùi  [bột liền]",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "10.0999.0527",
+    "ten": "Nắn, bó bột gãy 1/3 dưới thân xương cánh tay  [bột liền]",
+    "thoi_gian": 40
+  },
+  {
+    "ma": "03.3852.0521",
+    "ten": "Nắn, bó bột gãy một xương cẳng tay  [bột liền]",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "03.3854.0519",
+    "ten": "Nắn, bó bột gãy xương bàn, ngón tay [bột liền]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "18.0025.0069",
+    "ten": "Siêu âm doppler tử cung phần phụ",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0032.0069",
+    "ten": "Siêu âm doppler tử cung, buồng trứng qua đường bụng",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0055.0069",
+    "ten": "Siêu âm doppler tuyến vú",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "03.3864.0525",
+    "ten": "Nắn, bó bột gãy 1/3 trên hai xương cẳng chân  [bột liền]",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "03.3870.0519",
+    "ten": "Nắn, bó bột gãy xương bàn chân  [bột liền]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "03.3849.0521",
+    "ten": "Nắn, bó bột gãy 1/3 trên hai xương cẳng tay  [bột liền]",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "03.3826.0203",
+    "ten": "Thay băng, cắt chỉ vết mổ [chiều dài từ trên 15 cm đến 30 cm nhiễm trùng]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "03.3835.0529",
+    "ten": "Nắn, bó bột gãy 1/3 dưới xương đùi  [bột liền]",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "03.3844.0515",
+    "ten": "Nắn, bó bột trật khớp khuỷu [bột liền]",
+    "thoi_gian": 40
+  },
+  {
+    "ma": "10.0779.0556",
+    "ten": "Phẫu thuật kết hợp xương gãy thân xương chày",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "10.0780.0556",
+    "ten": "Phẫu thuật kết hợp xương gãy thân 2 xương cẳng chân",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "10.0739.0556",
+    "ten": "Phẫu thuật kết hợp xương gãy thân 2 xương cẳng tay",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "10.0740.0556",
+    "ten": "Phẫu thuật kết hợp xương gãy xương quay kèm trật khớp quay trụ dưới",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "18.0142.0021",
+    "ten": "Chụp X-quang niệu quản - bể thận ngược dòng [có thuốc cản quang]",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "14.0005.0815",
+    "ten": "Phẫu thuật tán nhuyễn thể thủy tinh bằng siêu âm (phaco) có hoặc không đặt IOL",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "18.0124.0016",
+    "ten": "Chụp X-quang thực quản cổ nghiêng [có thuốc cản quang]",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0130.0017",
+    "ten": "Chụp X-quang thực quản dạ dày [có thuốc cản quang]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0132.0018",
+    "ten": "Chụp X-quang đại tràng [có thuốc cản quang]",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "18.0132.0036",
+    "ten": "Chụp X-quang đại tràng [có thuốc cản quang, số hóa]",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "18.0133.0019",
+    "ten": "Chụp X-quang đường mật qua Kehr",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "10.0719.0556",
+    "ten": "Phẫu thuật kết hợp xương gãy xương đòn",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "03.1944.1017",
+    "ten": "Điều trị tủy răng sữa [nhiều chân]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "16.0050.1012",
+    "ten": "Điều trị tủy răng và hàn kín hệ thống ống tủy bằng Gutta percha nguội [răng số  4, 5]",
+    "thoi_gian": 120
+  },
+  {
+    "ma": "16.0050.1013",
+    "ten": "Điều trị tủy răng và hàn kín hệ thống ống tủy bằng Gutta percha nguội [răng số  6,7 hàm dưới]",
+    "thoi_gian": 120
+  },
+  {
+    "ma": "16.0050.1014",
+    "ten": "Điều trị tủy răng và hàn kín hệ thống ống tủy bằng Gutta percha nguội [răng số 1, 2, 3]",
+    "thoi_gian": 120
+  },
+  {
+    "ma": "16.0050.1015",
+    "ten": "Điều trị tủy răng và hàn kín hệ thống ống tủy bằng Gutta percha nguội [răng số 6,7 hàm trên]",
+    "thoi_gian": 120
+  },
+  {
+    "ma": "10.0815.0556",
+    "ten": "Phẫu thuật kết hợp xương gãy xương đốt bàn ngón tay",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "03.2245.0216",
+    "ten": "Khâu vết thương phần mềm vùng đầu cổ [ tổn thương nông chiều dài < l0 cm]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "15.0046.0872",
+    "ten": "Phẫu thuật lấy đường rò luân nhĩ [gây tê]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "10.0995.0517",
+    "ten": "Nắn, bó bột trật khớp vai [bột liền]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "15.0081.0918",
+    "ten": "Phẫu thuật nội soi cắt polyp mũi [gây mê]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "03.1858.1013",
+    "ten": "Điều trị tủy răng và hàn kín hệ thống ống tủy bằng Gutta percha nguội [răng số  6,7 hàm dưới]",
+    "thoi_gian": 120
+  },
+  {
+    "ma": "03.1858.1014",
+    "ten": "Điều trị tủy răng và hàn kín hệ thống ống tủy bằng Gutta percha nguội [răng số 1, 2, 3]",
+    "thoi_gian": 120
+  },
+  {
+    "ma": "10.1000.0515",
+    "ten": "Nắn, bó bột trật khớp khuỷu [bột liền]",
+    "thoi_gian": 40
+  },
+  {
+    "ma": "10.0998.0527",
+    "ten": "Nắn, bó bột gãy 1/3 giữa thân xương cánh tay  [bột liền]",
+    "thoi_gian": 40
+  },
+  {
+    "ma": "10.0989.0529",
+    "ten": "Nắn, bó bột gãy 1/3 trên xương đùi  [bột liền]",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "10.1005.0527",
+    "ten": "Nắn, bó bột gãy 1/3 giữa hai xương cẳng tay  [bột liền]",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "10.1006.0527",
+    "ten": "Nắn, bó bột gãy 1/3 dưới hai xương cẳng tay  [bột liền]",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "10.1007.0521",
+    "ten": "Nắn, bó bột gãy một xương cẳng tay  [bột liền]",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "10.1009.0519",
+    "ten": "Nắn, bó bột gãy xương bàn, ngón tay [bột liền]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "18.0010.0069",
+    "ten": "Siêu âm doppler u tuyến, hạch vùng cổ",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0021.0069",
+    "ten": "Siêu âm doppler các khối u trong ổ bụng",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0022.0069",
+    "ten": "Siêu âm doppler gan lách",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0026.0069",
+    "ten": "Siêu âm doppler thai nhi (thai, nhau thai, dây rốn, động mạch tử cung)",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "03.3865.0525",
+    "ten": "Nắn, bó bột gãy 1/3 giữa hai xương cẳng chân  [bột liền]",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "03.3866.0525",
+    "ten": "Nắn, bó bột gãy 1/3 dưới hai xương cẳng chân  [bột liền]",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "03.3872.0519",
+    "ten": "Nắn, bó bột gãy xương ngón chân [bột liền]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "03.3826.0200",
+    "ten": "Thay băng, cắt chỉ vết mổ [chiều dài  ≤ 15cm]",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "15.0209.1041",
+    "ten": "Cắt phanh lưỡi [không gây mê]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "03.3826.0205",
+    "ten": "Thay băng, cắt chỉ vết mổ [chiều dài > 50cm nhiễm trùng]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "03.3833.0529",
+    "ten": "Nắn, bó bột gãy 1/3 trên xương đùi  [bột liền]",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "03.3843.0527",
+    "ten": "Nắn, bó bột gãy 1/3 dưới thân xương cánh tay  [bột liền]",
+    "thoi_gian": 40
+  },
+  {
+    "ma": "03.3851.0521",
+    "ten": "Nắn, bó bột gãy 1/3 dưới hai xương cẳng tay  [bột liền]",
+    "thoi_gian": 45
+  },
+  {
+    "ma": "01.0175.0196",
+    "ten": "Thận nhân tạo thường quy",
+    "thoi_gian": 180
+  },
+  {
+    "ma": "10.0781.0556",
+    "ten": "Phẫu thuật kết hợp xương gãy xương mác đơn thuần",
+    "thoi_gian": 90
+  },
+  {
+    "ma": "10.0772.0548",
+    "ten": "Phẫu thuật kết hợp xương gãy bánh chè",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "03.3842.0527",
+    "ten": "Nắn, bó bột gãy 1/3 giữa thân xương cánh tay  [bột liền]",
+    "thoi_gian": 40
+  },
+  {
+    "ma": "03.3826.2047",
+    "ten": "Thay băng, cắt chỉ vết mổ [chiều dài trên 15cm đến 30 cm]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "03.3911.0201",
+    "ten": "Thay băng, cắt chỉ [chiều dài trên 15cm đến 30 cm]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "18.0068.0011",
+    "ten": "Chụp X-quang mặt thẳng nghiêng [≤ 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0091.0011",
+    "ten": "Chụp X-quang cột sống thắt lưng thẳng nghiêng [≤ 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0092.0011",
+    "ten": "Chụp X-quang cột sống thắt lưng chếch hai bên [≤ 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0095.0010",
+    "ten": "Chụp X-quang cột sống thắt lưng De Sèze [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0096.0011",
+    "ten": "Chụp X-quang cột sống cùng cụt thẳng nghiêng [≤ 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0098.0010",
+    "ten": "Chụp X-quang khung chậu thẳng [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0099.0010",
+    "ten": "Chụp X-quang xương đòn thẳng hoặc chếch [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0100.0010",
+    "ten": "Chụp X-quang khớp vai thẳng [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0101.0010",
+    "ten": "Chụp X-quang khớp vai nghiêng hoặc chếch  [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0102.0010",
+    "ten": "Chụp X-quang xương bả vai thẳng nghiêng  [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0103.0011",
+    "ten": "Chụp X-quang xương cánh tay thẳng nghiêng [≤ 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0104.0011",
+    "ten": "Chụp X-quang khớp khuỷu thẳng, nghiêng hoặc chếch [≤ 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0106.0011",
+    "ten": "Chụp X-quang xương cẳng tay thẳng nghiêng [≤ 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0110.0010",
+    "ten": "Chụp X-quang khớp háng nghiêng [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0111.0011",
+    "ten": "Chụp X-quang xương đùi thẳng nghiêng [≤ 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0112.0011",
+    "ten": "Chụp X-quang khớp gối thẳng, nghiêng hoặc chếch [≤ 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0114.0011",
+    "ten": "Chụp X-quang xương cẳng chân thẳng nghiêng  [≤ 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0115.0011",
+    "ten": "Chụp X-quang xương cổ chân thẳng, nghiêng hoặc chếch [≤ 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0116.0011",
+    "ten": "Chụp X-quang xương bàn, ngón chân thẳng, nghiêng hoặc chếch  [≤ 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0119.0010",
+    "ten": "Chụp X-quang ngực thẳng [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0123.0010",
+    "ten": "Chụp X-quang đỉnh phổi ưỡn [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0100.0029",
+    "ten": "Chụp X-quang khớp vai thẳng [số hóa 2 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0119.0029",
+    "ten": "Chụp X-quang ngực thẳng [số hóa 2 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0072.0029",
+    "ten": "Chụp X-quang Blondeau [số hóa 2 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0087.0010",
+    "ten": "Chụp X-quang cột sống cổ chếch hai bên [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0090.0011",
+    "ten": "Chụp X-quang cột sống ngực thẳng nghiêng hoặc chếch [≤ 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0093.0011",
+    "ten": "Chụp X-quang cột sống thắt lưng L5-S1 thẳng nghiêng [≤ 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0094.0011",
+    "ten": "Chụp X-quang cột sống thắt lưng động, gập ưỡn [≤ 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0105.0010",
+    "ten": "Chụp X-quang khớp khuỷu gập (Jones hoặc Coyle) [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0107.0011",
+    "ten": "Chụp X-quang xương cổ tay thẳng, nghiêng hoặc chếch [≤ 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0108.0010",
+    "ten": "Chụp X-quang xương bàn ngón tay thẳng, nghiêng hoặc chếch [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0120.0010",
+    "ten": "Chụp X-quang ngực nghiêng hoặc chếch mỗi bên [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0125.0029",
+    "ten": "Chụp X-quang bụng không chuẩn bị thẳng hoặc nghiêng [số hóa 2 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0120.0028",
+    "ten": "Chụp X-quang ngực nghiêng hoặc chếch mỗi bên [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0077.0028",
+    "ten": "Chụp X-quang Chausse III [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0080.0028",
+    "ten": "Chụp X-quang khớp thái dương hàm [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0084.0028",
+    "ten": "Chụp X-quang phim cắn (Occlusal)",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0071.0028",
+    "ten": "Chụp X-quang hốc mắt thẳng nghiêng  [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0102.0028",
+    "ten": "Chụp X-quang xương bả vai thẳng nghiêng [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0111.0028",
+    "ten": "Chụp X-quang xương đùi thẳng nghiêng [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0115.0028",
+    "ten": "Chụp X-quang xương cổ chân thẳng, nghiêng hoặc chếch [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0129.0028",
+    "ten": "Chụp X-quang phim đo sọ thẳng, nghiêng (Cephalometric) [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0070.0010",
+    "ten": "Chụp X-quang sọ tiếp tuyến [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0106.0029",
+    "ten": "Chụp X-quang xương cẳng tay thẳng nghiêng [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0104.0013",
+    "ten": "Chụp X-quang khớp khuỷu thẳng, nghiêng hoặc chếch [> 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0107.0013",
+    "ten": "Chụp X-quang xương cổ tay thẳng, nghiêng hoặc chếch [> 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0107.0029",
+    "ten": "Chụp X-quang xương cổ tay thẳng, nghiêng hoặc chếch [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0108.0013",
+    "ten": "Chụp X-quang xương bàn ngón tay thẳng, nghiêng hoặc chếch [> 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0111.0013",
+    "ten": "Chụp X-quang xương đùi thẳng nghiêng [> 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0118.0013",
+    "ten": "Chụp X-quang toàn bộ chi dưới thẳng [> 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0122.0013",
+    "ten": "Chụp X-quang khớp ức đòn thẳng chếch [> 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0095.0012",
+    "ten": "Chụp X-quang cột sống thắt lưng De Sèze [ > 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0101.0012",
+    "ten": "Chụp X-quang khớp vai nghiêng hoặc chếch  [> 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0087.0029",
+    "ten": "Chụp X-quang cột sống cổ chếch hai bên [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0089.0029",
+    "ten": "Chụp X-quang cột sống cổ C1-C2  [số hóa 2 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0092.0029",
+    "ten": "Chụp X-quang cột sống thắt lưng chếch hai bên [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0094.0013",
+    "ten": "Chụp X-quang cột sống thắt lưng động, gập ưỡn [ > 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0125.0028",
+    "ten": "Chụp X-quang bụng không chuẩn bị thẳng hoặc nghiêng [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0128.0028",
+    "ten": "Chụp X-quang tại phòng mổ",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0105.0028",
+    "ten": "Chụp X-quang khớp khuỷu gập (Jones hoặc Coyle) [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0109.0028",
+    "ten": "Chụp X-quang khớp háng thẳng hai bên [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0110.0028",
+    "ten": "Chụp X-quang khớp háng nghiêng [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0119.0028",
+    "ten": "Chụp X-quang ngực thẳng [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0095.0028",
+    "ten": "Chụp X-quang cột sống thắt lưng De Sèze [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0098.0028",
+    "ten": "Chụp X-quang khung chậu thẳng [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0099.0028",
+    "ten": "Chụp X-quang xương đòn thẳng hoặc chếch [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0100.0028",
+    "ten": "Chụp X-quang khớp vai thẳng [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0101.0028",
+    "ten": "Chụp X-quang khớp vai nghiêng hoặc chếch [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0078.0028",
+    "ten": "Chụp X-quang Schuller [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0079.0028",
+    "ten": "Chụp X-quang Stenvers [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0067.0028",
+    "ten": "Chụp X-quang sọ thẳng/nghiêng [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0082.0028",
+    "ten": "Chụp X-quang răng cánh cắn (Bite wing) [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0083.0028",
+    "ten": "Chụp X-quang răng toàn cảnh [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0085.0028",
+    "ten": "Chụp X-quang mỏm trâm [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0074.0028",
+    "ten": "Chụp X-quang hàm chếch một bên [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0075.0028",
+    "ten": "Chụp X-quang xương chính mũi nghiêng hoặc tiếp tuyến [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0076.0028",
+    "ten": "Chụp X-quang hố yên thẳng hoặc nghiêng  [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0069.0028",
+    "ten": "Chụp X-quang mặt thấp hoặc mặt cao [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0070.0028",
+    "ten": "Chụp X-quang sọ tiếp tuyến [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0072.0028",
+    "ten": "Chụp X-quang Blondeau [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0073.0028",
+    "ten": "Chụp X-quang Hirtz [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0068.0028",
+    "ten": "Chụp X-quang mặt thẳng nghiêng [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0086.0028",
+    "ten": "Chụp X-quang cột sống cổ thẳng nghiêng [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0087.0028",
+    "ten": "Chụp X-quang cột sống cổ chếch hai bên [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0089.0028",
+    "ten": "Chụp X-quang cột sống cổ C1-C2  [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0090.0028",
+    "ten": "Chụp X-quang cột sống ngực thẳng nghiêng hoặc chếch [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0091.0028",
+    "ten": "Chụp X-quang cột sống thắt lưng thẳng nghiêng [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0092.0028",
+    "ten": "Chụp X-quang cột sống thắt lưng chếch hai bên [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0093.0028",
+    "ten": "Chụp X-quang cột sống thắt lưng L5-S1 thẳng nghiêng [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0094.0028",
+    "ten": "Chụp X-quang cột sống thắt lưng động, gập ưỡn [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0096.0028",
+    "ten": "Chụp X-quang cột sống cùng cụt thẳng nghiêng [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0103.0028",
+    "ten": "Chụp X-quang xương cánh tay thẳng nghiêng [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0104.0028",
+    "ten": "Chụp X-quang khớp khuỷu thẳng, nghiêng hoặc chếch [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0106.0028",
+    "ten": "Chụp X-quang xương cẳng tay thẳng nghiêng [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0107.0028",
+    "ten": "Chụp X-quang xương cổ tay thẳng, nghiêng hoặc chếch [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0108.0028",
+    "ten": "Chụp X-quang xương bàn ngón tay thẳng, nghiêng hoặc chếch [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0112.0028",
+    "ten": "Chụp X-quang khớp gối thẳng, nghiêng hoặc chếch [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0113.0028",
+    "ten": "Chụp X-quang xương bánh chè và khớp đùi bánh chè [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0114.0028",
+    "ten": "Chụp X-quang xương cẳng chân thẳng nghiêng [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0116.0028",
+    "ten": "Chụp X-quang xương bàn, ngón chân thẳng, nghiêng hoặc chếch [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0117.0028",
+    "ten": "Chụp X-quang xương gót thẳng nghiêng [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0121.0028",
+    "ten": "Chụp X-quang xương ức thẳng, nghiêng [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0122.0028",
+    "ten": "Chụp X-quang khớp ức đòn thẳng chếch [số hóa 1 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0123.0028",
+    "ten": "Chụp X-quang đỉnh phổi ưỡn [số hóa 1 phim]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0127.0028",
+    "ten": "Chụp X-quang tại giường",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0067.0013",
+    "ten": "Chụp X-quang sọ thẳng/nghiêng [> 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0067.0029",
+    "ten": "Chụp X-quang sọ thẳng/nghiêng [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0068.0013",
+    "ten": "Chụp X-quang mặt thẳng nghiêng [> 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0068.0029",
+    "ten": "Chụp X-quang mặt thẳng nghiêng [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0069.0010",
+    "ten": "Chụp X-quang mặt thấp hoặc mặt cao  [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0071.0029",
+    "ten": "Chụp X-quang hốc mắt thẳng nghiêng  [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0072.0010",
+    "ten": "Chụp X-quang Blondeau [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0073.0010",
+    "ten": "Chụp X-quang Hirtz [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0085.0010",
+    "ten": "Chụp X-quang mỏm trâm [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0088.0030",
+    "ten": "Chụp X-quang cột sống cổ động, nghiêng 3 tư thế [số hóa 3 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0123.0012",
+    "ten": "Chụp X-quang đỉnh phổi ưỡn [ > 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0125.0012",
+    "ten": "Chụp X-quang bụng không chuẩn bị thẳng hoặc nghiêng  [> 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0113.0013",
+    "ten": "Chụp X-quang xương bánh chè và khớp đùi bánh chè  [> 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0129.0029",
+    "ten": "Chụp X-quang phim đo sọ thẳng, nghiêng (Cephalometric) [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0102.0013",
+    "ten": "Chụp X-quang xương bả vai thẳng nghiêng [> 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0102.0029",
+    "ten": "Chụp X-quang xương bả vai thẳng nghiêng [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0103.0013",
+    "ten": "Chụp X-quang xương cánh tay thẳng nghiêng [> 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0103.0029",
+    "ten": "Chụp X-quang xương cánh tay thẳng nghiêng [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0104.0029",
+    "ten": "Chụp X-quang khớp khuỷu thẳng, nghiêng hoặc chếch [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0105.0012",
+    "ten": "Chụp X-quang khớp khuỷu gập (Jones hoặc Coyle) [> 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0106.0013",
+    "ten": "Chụp X-quang xương cẳng tay thẳng nghiêng [> 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0108.0029",
+    "ten": "Chụp X-quang xương bàn ngón tay thẳng, nghiêng hoặc chếch [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0109.0012",
+    "ten": "Chụp X-quang khớp háng thẳng hai bên [> 24x30 cm, 1 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0110.0012",
+    "ten": "Chụp X-quang khớp háng nghiêng [> 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0111.0029",
+    "ten": "Chụp X-quang xương đùi thẳng nghiêng [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0112.0013",
+    "ten": "Chụp X-quang khớp gối thẳng, nghiêng hoặc chếch [ >24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0112.0029",
+    "ten": "Chụp X-quang khớp gối thẳng, nghiêng hoặc chếch [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0113.0029",
+    "ten": "Chụp X-quang xương bánh chè và khớp đùi bánh chè [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0114.0013",
+    "ten": "Chụp X-quang xương cẳng chân thẳng nghiêng  [> 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0114.0029",
+    "ten": "Chụp X-quang xương cẳng chân thẳng nghiêng [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0115.0013",
+    "ten": "Chụp X-quang xương cổ chân thẳng, nghiêng hoặc chếch [> 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0115.0029",
+    "ten": "Chụp X-quang xương cổ chân thẳng, nghiêng hoặc chếch [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0116.0013",
+    "ten": "Chụp X-quang xương bàn, ngón chân thẳng, nghiêng hoặc chếch  [> 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0116.0029",
+    "ten": "Chụp X-quang xương bàn, ngón chân thẳng, nghiêng hoặc chếch [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0117.0011",
+    "ten": "Chụp X-quang xương gót thẳng nghiêng [≤ 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0117.0029",
+    "ten": "Chụp X-quang xương gót thẳng nghiêng [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0118.0030",
+    "ten": "Chụp X-quang toàn bộ chi dưới thẳng [số hóa 3 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0119.0012",
+    "ten": "Chụp X-quang ngực thẳng [ > 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0120.0012",
+    "ten": "Chụp X-quang ngực nghiêng hoặc chếch mỗi bên [ > 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0121.0013",
+    "ten": "Chụp X-quang xương ức thẳng, nghiêng [> 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0121.0029",
+    "ten": "Chụp X-quang xương ức thẳng, nghiêng [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0122.0029",
+    "ten": "Chụp X-quang khớp ức đòn thẳng chếch [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0094.0029",
+    "ten": "Chụp X-quang cột sống thắt lưng động, gập ưỡn [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0096.0013",
+    "ten": "Chụp X-quang cột sống cùng cụt thẳng nghiêng [> 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0096.0029",
+    "ten": "Chụp X-quang cột sống cùng cụt thẳng nghiêng [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0097.0030",
+    "ten": "Chụp X-quang khớp cùng chậu thẳng chếch hai bên [số hóa 3 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0098.0012",
+    "ten": "Chụp X-quang khung chậu thẳng [ > 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0099.0012",
+    "ten": "Chụp X-quang xương đòn thẳng hoặc chếch [> 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0100.0012",
+    "ten": "Chụp X-quang khớp vai thẳng [ > 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0078.0010",
+    "ten": "Chụp X-quang Schuller [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0080.0010",
+    "ten": "Chụp X-quang khớp thái dương hàm [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0067.0010",
+    "ten": "Chụp X-quang sọ thẳng/nghiêng [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0082.0010",
+    "ten": "Chụp X-quang răng cánh cắn (Bite wing) [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0086.0013",
+    "ten": "Chụp X-quang cột sống cổ thẳng nghiêng [> 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0086.0029",
+    "ten": "Chụp X-quang cột sống cổ thẳng nghiêng [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0087.0013",
+    "ten": "Chụp X-quang cột sống cổ chếch hai bên [> 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0089.0010",
+    "ten": "Chụp X-quang cột sống cổ C1-C2 [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0090.0013",
+    "ten": "Chụp X-quang cột sống ngực thẳng nghiêng hoặc chếch [> 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0090.0029",
+    "ten": "Chụp X-quang cột sống ngực thẳng nghiêng hoặc chếch [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0091.0013",
+    "ten": "Chụp X-quang cột sống thắt lưng thẳng nghiêng [ > 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0091.0029",
+    "ten": "Chụp X-quang cột sống thắt lưng thẳng nghiêng [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0092.0013",
+    "ten": "Chụp X-quang cột sống thắt lưng chếch hai bên [> 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0093.0013",
+    "ten": "Chụp X-quang cột sống thắt lưng L5-S1 thẳng nghiêng [> 24x30 cm, 2 tư thế]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0093.0029",
+    "ten": "Chụp X-quang cột sống thắt lưng L5-S1 thẳng nghiêng [số hóa 2 phim]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "18.0074.0010",
+    "ten": "Chụp X-quang hàm chếch một bên [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0075.0010",
+    "ten": "Chụp X-quang xương chính mũi nghiêng hoặc tiếp tuyến [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0076.0010",
+    "ten": "Chụp X-quang hố yên thẳng hoặc nghiêng [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0077.0010",
+    "ten": "Chụp X-quang Chausse III [≤ 24x30 cm, 1 tư thế]",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "23.0228.1483",
+    "ten": "Định lượng CRP (C-Reactive Protein)",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "14.0205.0759",
+    "ten": "Đốt lông xiêu, nhổ lông siêu",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "07.0042.0356",
+    "ten": "Cắt 1 thùy tuyến giáp và lấy nhân thùy còn lại trong bướu giáp nhân bằng dao siêu âm",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "15.0304.0505",
+    "ten": "Trích áp xe nhỏ vùng đầu cổ",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "18.0049.0004",
+    "ten": "Siêu âm tim, màng tim qua thành ngực",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "07.0231.0505",
+    "ten": "Trích rạch, dẫn lưu ổ áp xe trên người bệnh đái tháo đường",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "13.0049.0635",
+    "ten": "Nạo sót thai, nạo sót rau sau sảy, sau đẻ",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "23.0218.1534",
+    "ten": "Đo hoạt độ LDH (Lactat dehydrogenase) [dịch chọc dò]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "14.0207.0738",
+    "ten": "Trích chắp, lẹo, nang lông mi; trích áp xe mi, kết mạc",
+    "thoi_gian": 10
+  },
+  {
+    "ma": "14.0240.0845",
+    "ten": "Siêu âm mắt",
+    "thoi_gian": 10
+  },
+  {
+    "ma": "18.0135.0025",
+    "ten": "Chụp X-quang đường rò",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "14.0255.0755",
+    "ten": "Đo nhãn áp",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "23.0029.1473",
+    "ten": "Định lượng Canxi toàn phần [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0032.1468",
+    "ten": "Định lượng CA 125 (cancer antigen 125) [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "01.0066.1888",
+    "ten": "Đặt nội khí quản",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "15.0086.1001",
+    "ten": "Phẫu thuật cắt u nang răng sinh, u nang sàn mũi",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "03.0077.1888",
+    "ten": "Đặt nội khí quản",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "13.0144.0721",
+    "ten": "Thủ thuật xoắn polyp cổ tử cung, âm đạo",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "13.0151.0601",
+    "ten": "Trích áp xe tuyến Bartholin",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "13.0163.0602",
+    "ten": "Trích áp xe vú",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "23.0173.1575",
+    "ten": "Định tính Amphetamine (test nhanh) [niệu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0175.1576",
+    "ten": "Định lượng Amylase [niệu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0189.1587",
+    "ten": "Định lượng MAU (Micro Albumin Urine) [niệu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "13.0123.0654",
+    "ten": "Phẫu thuật cắt polyp buồng tử cung (đường bụng, đường âm đạo)",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "21.0092.0755",
+    "ten": "Đo nhãn áp",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "23.0208.1605",
+    "ten": "Định lượng Glucose [dịch não tủy]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0210.1607",
+    "ten": "Định lượng Protein [dịch não tủy]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0217.1605",
+    "ten": "Định lượng Glucose [dịch chọc dò]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "23.0157.1567",
+    "ten": "Định lượng Transferrin [Máu]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "18.0083.0014",
+    "ten": "Chụp X-quang răng toàn cảnh",
+    "thoi_gian": 1
+  },
+  {
+    "ma": "18.0143.0033",
+    "ten": "Chụp X-quang niệu đạo bàng quang ngược dòng",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "18.0144.0022",
+    "ten": "Chụp X-quang bàng quang trên xương mu",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "03.3909.0505",
+    "ten": "Trích rạch áp xe nhỏ",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "03.3871.0532",
+    "ten": "Nắn, bó bột gãy xương gót",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "10.0954.0576_GT",
+    "ten": "Phẫu thuật vết thương phần mềm đơn giản/rách da đầu",
+    "thoi_gian": 90
+  },
+  {
+    "ma": "13.0007.0671_GT",
+    "ten": "Phẫu thuật lấy thai lần đầu",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "13.0123.0654_GT",
+    "ten": "Phẫu thuật cắt polyp buồng tử cung (đường bụng, đường âm đạo)",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "13.0067.0657_GT",
+    "ten": "Phẫu thuật cắt tử cung đường âm đạo",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "03.3797.0571_GT",
+    "ten": "Tháo bỏ các ngón chân",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "10.0811.0559_GT",
+    "ten": "Phẫu thuật vết thương phần mềm tổn thương gân gấp",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "10.0862.0571_GT",
+    "ten": "Phẫu thuật làm mỏm cụt ngón và đốt bàn ngón",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "13.0071.0679_GT",
+    "ten": "Phẫu thuật mở bụng bóc u xơ tử cung",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "13.0002.0672_GT",
+    "ten": "Phẫu thuật lấy thai lần hai trở lên",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "10.0847.0551_GT",
+    "ten": "Phẫu thuật điều trị viêm bao hoạt dịch của gân gấp bàn ngón tay",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "13.0032.0632_GT",
+    "ten": "Lấy khối máu tụ âm đạo, tầng sinh môn",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "13.0005.0675_GT",
+    "ten": "Phẫu thuật lấy thai do bệnh lý sản khoa (rau tiền đạo, rau bong non, tiền sản giật, sản giật...)",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "12.0267.0653_GT",
+    "ten": "Cắt u vú lành tính",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "13.0074.0686_GT",
+    "ten": "Phẫu thuật mở bụng xử trí viêm phúc mạc tiểu khung, viêm phần phụ, ứ mủ vòi trứng",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "10.0875.0559_GT",
+    "ten": "Phẫu thuật tổn thương gân chày trước",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "10.9003.0200_BS",
+    "ten": "Thay băng [chiều dài  ≤ 15cm]",
+    "thoi_gian": 20
+  },
+  {
+    "ma": "10.9003.0203_BS",
+    "ten": "Thay băng [chiều dài từ trên 15 cm đến 30 cm nhiễm trùng]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "10.0877.0559_GT",
+    "ten": "Phẫu thuật tổn thương gân Achille",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "01.0267.0205",
+    "ten": "Thay băng cho các vết thương hoại tử rộng (một lần) [chiều dài > 50cm]",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "13.0224.0631_GT",
+    "ten": "Triệt sản nữ qua đường rạch nhỏ",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "18.0129.0014",
+    "ten": "Chụp X-quang phim đo sọ thẳng, nghiêng (Cephalometric) [thường]",
+    "thoi_gian": 2
+  },
+  {
+    "ma": "10.9003.0201_BS",
+    "ten": "Thay băng [chiều dài trên 15cm đến 30 cm]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "13.0174.0653_GT",
+    "ten": "Cắt u vú lành tính",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "13.0006.0673_GT",
+    "ten": "Phẫu thuật lấy thai trên người bệnh có bệnh truyền nhiễm (viêm gan nặng, HIV-AIDS, H5N1, tiêu chảy cấp...)",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "10.0810.0559_GT",
+    "ten": "Phẫu thuật vết thương bàn tay tổn thương gân duỗi",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "01.0267.0203",
+    "ten": "Thay băng cho các vết thương hoại tử rộng (một lần) [chiều dài từ trên 15 cm đến 30 cm]",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "10.9004.0075_BS",
+    "ten": "Cắt chỉ",
+    "thoi_gian": 15
+  },
+  {
+    "ma": "10.0876.0559_GT",
+    "ten": "Phẫu thuật tổn thương gân duỗi dài ngón I",
+    "thoi_gian": 30
+  },
+  {
+    "ma": "13.0004.0675_GT",
+    "ten": "Phẫu thuật lấy thai trên người bệnh mắc bệnh toàn thân (tim, thận, gan, huyết học, nội tiết...)",
+    "thoi_gian": 5
+  },
+  {
+    "ma": "13.0068.0681_GT",
+    "ten": "Phẫu thuật mở bụng cắt tử cung hoàn toàn",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "10.0840.0559_GT",
+    "ten": "Khâu tổn thương gân gấp bàn tay ở vùng II",
+    "thoi_gian": 60
+  },
+  {
+    "ma": "17.0018.0221",
+    "ten": "Điều trị bằng Parafin",
+    "thoi_gian": 20
+  }
+]
